@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@ai-sdk/openai": "^2.0.67",
+    "@ai-sdk/openai-compatible": "^1.0.27",
     "@ai-sdk/react": "^2.0.93",
     "ai": "^5.0.93",
     "next": "16.0.3",
